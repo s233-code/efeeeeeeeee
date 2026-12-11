@@ -1,12 +1,9 @@
 name: Build AutoFishing26
 
-on:
+'on':
   workflow_dispatch:
   push:
-    branches:
-      
-main
-master
+    branches: [main, master]
 
 jobs:
   build:
@@ -17,7 +14,7 @@ name: Checkout source
       uses: actions/checkout@v4
 
       
-name: Set up Java 25
+name: Set up Java
       uses: actions/setup-java@v4
       with:
         distribution: temurin
